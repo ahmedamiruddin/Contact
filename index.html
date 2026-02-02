@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmed Ameeruddin</title>
+  <meta name="theme-color" content="#0F1115" />
+  <style>
+    :root{
+      --bg:#0F1115;
+      --card:#151822;
+      --gold:#C9A24D;
+      --muted:#B8BDC7;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 50% -10%, rgba(201,162,77,.18), transparent 55%), var(--bg);
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:24px;
+    }
+    .wrap{width:min(520px, 100%);}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+      border:1px solid rgba(201,162,77,.18);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:22px;
+    }
+    h1{
+      margin:0 0 6px 0;
+      font-size:28px;
+      letter-spacing:.06em;
+      text-transform:uppercase;
+      color:#F5F7FA;
+    }
+    .sub{
+      margin:0 0 14px 0;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.4;
+    }
+    .divider{
+      height:1px;
+      background: linear-gradient(90deg, transparent, rgba(201,162,77,.55), transparent);
+      margin:14px 0 16px;
+    }
+    .btn{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      width:100%;
+      text-decoration:none;
+      padding:14px 14px;
+      border-radius: 14px;
+      background: rgba(201,162,77,.11);
+      border:1px solid rgba(201,162,77,.35);
+      color:#fff;
+      font-weight:700;
+      letter-spacing:.02em;
+      margin:12px 0;
+      transition: transform .06s ease, background .15s ease;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(201,162,77,.16);}
+    .icon{
+      width:34px; height:34px;
+      display:grid; place-items:center;
+      border-radius: 10px;
+      background: rgba(201,162,77,.18);
+      border:1px solid rgba(201,162,77,.28);
+      color: var(--gold);
+      font-size:18px;
+      flex:0 0 auto;
+    }
+    .meta{
+      margin-top:14px;
+      color: rgba(184,189,199,.9);
+      font-size:12px;
+      line-height:1.5;
+      text-align:center;
+    }
+    .meta a{color: var(--gold); text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Ahmed Ameeruddin</h1>
+      <p class="sub">Entrepreneur | Founder<br/>Ameer Group of Companies</p>
+      <div class="divider"></div>
+
+      <a class="btn" href="tel:+923332709690"><span class="icon">📞</span>Call</a>
+      <a class="btn" href="https://wa.me/923332709690"><span class="icon">🟢</span>WhatsApp</a>
+      <a class="btn" href="mailto:Ahmed_amiruddin@hotmail.com"><span class="icon">✉️</span>Email</a>
+      <a class="btn" href="./Ahmed_Ameeruddin.vcf" download><span class="icon">💾</span>Save Contact</a>
+
+      <div class="meta">
+        Tip: add this page link to your QR code.<br/>
+        If you need help updating the QR on your card, share your GitHub Pages URL.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
